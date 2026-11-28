@@ -1,3 +1,3 @@
 # dab_bakehouse_analytics
 
-this is for bakehose analytics
+This is for bakehose analytics
